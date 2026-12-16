@@ -52,23 +52,5 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=KODIYARASU01&theme=ocean_dark&hide_border=false" alt="GitHub Streak" />
 </p>
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KODIYARASU01&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="GitHub Trophies" />
-</p>
-
----
-
-## ☕ Support My Work
-
-If my code or projects help you out, consider supporting me:
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/kodiyarasu004@oksbi)
-
-<p align="right">
-  <img src="https://visitcount.itsvg.in/api?id=KODIYARASU01&icon=9&color=0" alt="Profile Views" />
-</p>
   
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
